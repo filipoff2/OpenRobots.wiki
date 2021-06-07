@@ -3,6 +3,6 @@ Modules
 - skeleton
 - PC 
 - Traction
-- power and power mangment
+- power and power management
 
 
