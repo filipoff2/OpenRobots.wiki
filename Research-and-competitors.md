@@ -13,4 +13,5 @@ https://www.youtube.com/watch?v=sFJE_PsUlm8&t=377s
 
 https://www.youtube.com/watch?v=NDL2_DEqnKE
 
-
+# DC motors
+https://www.youtube.com/watch?v=I7IFsQ4tQU8
