@@ -2,6 +2,7 @@
 ## Magni
 https://www.youtube.com/watch?v=SPWtbo25dm8&t=2s
 
+
 # Firmware hacks
 
 https://github.com/NiklasFauth/hoverboard-firmware-hack/
@@ -15,3 +16,8 @@ https://www.youtube.com/watch?v=NDL2_DEqnKE
 
 # DC motors
 https://www.youtube.com/watch?v=I7IFsQ4tQU8
+
+# Controllers 
+## Motor controllers 
+https://github.com/STMicroelectronics
+ 
