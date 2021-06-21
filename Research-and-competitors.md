@@ -20,4 +20,5 @@ https://www.youtube.com/watch?v=I7IFsQ4tQU8
 # Controllers 
 ## Motor controllers 
 https://github.com/STMicroelectronics
+https://www.electronics-lab.com/project/3-phase-ac-motor-controller/
  
