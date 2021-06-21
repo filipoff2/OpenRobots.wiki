@@ -17,6 +17,8 @@ https://www.youtube.com/watch?v=NDL2_DEqnKE
 # DC motors
 https://www.youtube.com/watch?v=I7IFsQ4tQU8
 
+https://github.com/AustinOwens/robodog
+
 # Controllers 
 ## Motor controllers 
 https://github.com/STMicroelectronics
