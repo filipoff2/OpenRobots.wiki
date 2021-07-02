@@ -29,6 +29,8 @@ https://www.youtube.com/watch?v=_VUtfK4bCl8&list=PLJtm2YNbaY4-mPPJy818D5XtLNfD23
 
 https://www.electronics-lab.com/project/3-phase-ac-motor-controller/
 
+https://www.youtube.com/watch?v=OZvjfbpXpro
+
 
 # Usages / Ads
 https://www.youtube.com/watch?v=9gnYQsXk58o
