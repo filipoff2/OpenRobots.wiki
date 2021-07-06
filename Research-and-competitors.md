@@ -14,6 +14,10 @@ https://www.youtube.com/watch?v=sFJE_PsUlm8&t=377s
 
 https://www.youtube.com/watch?v=NDL2_DEqnKE
 
+https://www.youtube.com/watch?v=c7rHksJnZfw&t=44s
+
+https://www.microchip.com/DevelopmentTools/ProductDetails/ATSAMD21BLDC24V-STK
+
 # DC motors
 https://www.youtube.com/watch?v=I7IFsQ4tQU8
 
